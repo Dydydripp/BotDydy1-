@@ -25,4 +25,21 @@ const start = async () => {
     logger.error(error)
   }
 }
+let bannedNumbers = [];
+
+if (text.startsWith('.ban ')) {
+  const number = text.split(' ')[1];
+  if (!bannedNumbers.includes(number)) {
+    bannedNumbers.push(number);
+    await sock.sendMessage(from, { text: `✅ number jwenn ban.` );
+   else 
+    await sock.sendMessage(from,  text: `⚠️{number} te deja ban.` });
+  }
+  return;
+}
+
+if (bannedNumbers.includes(sender)) {
+  console.log(`⛔ Moun sa a (${sender}) jwenn ban. Pa reponn.`);
+  return;
+}
 start()
