@@ -1,4 +1,11 @@
-const { Client, logger } = require('./lib/client')
+```js
+const express = require('express');
+const app = express();
+
+app.get('/', (req, res) => res.send('✅ Bot aktif!'));
+
+const PORT = process.env.PORT || 3000;
+app.listen(PORT, () => console.log(`✅ Keep alive sou port ${PORT}`));const { Client, logger } = require('./lib/client')
 const { DATABASE, VERSION } = require('./config')
 const { stopInstance } = require('./lib/pm2')
 
